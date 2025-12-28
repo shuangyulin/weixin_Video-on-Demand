@@ -1,0 +1,9 @@
+{
+  "navigationBarBackgroundColor": "#68865F",
+  "navigationBarTextStyle": "white",
+  "navigationBarTitleText": "答题记录",
+  "usingComponents": {
+    "mescroll-uni": "/components/mescroll-uni/mescroll-uni",
+    "uni-transition": "/components/uni-transition/uni-transition"
+  }
+}
